@@ -1,4 +1,12 @@
-## 实现一个弹窗
+- 绝对定位
+- getElementsByClassName：通过类名获取元素的节点，返回的是一个集合
+- 当点击内部元素的时候，防止冒泡到父元素，触发关闭弹窗
+- 阻止冒泡
+  - 各大浏览器下：event.stopProPagation 阻止冒泡
+  - ie浏览器： window.event.cancelBubble
+- 阻止默认行为： 
+  - 各大浏览器下：event.preventDefault
+  - ie浏览器： window.event.returnValue = false;
 
 ```html
 <!DOCTYPE html>
